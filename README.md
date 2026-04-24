@@ -1,6 +1,6 @@
 # 🌾 AgriAssistant – The Smart Farming Companion
 
-### 🚀 *AI-powered digital assistant for modern agriculture*
+###  *AI-powered digital assistant for modern agriculture*
 
 ---
 
@@ -151,7 +151,7 @@ npm run dev
 
 ## 👥 Team
 
-* **Team Name:** AgroAI
+* **Team Name:** Tetravex
 * **Members:** [Add Names]
 
 ---
