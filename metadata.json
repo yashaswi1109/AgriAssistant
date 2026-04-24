@@ -1,0 +1,13 @@
+{
+  "name": "AgriAssistant",
+  "description": "A digital farming companion providing AI-powered advice, market prices, and disease detection.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "AI-powered agriculture advice",
+    "Real-time market prices",
+    "Crop disease detection",
+    "Government scheme discovery"
+  ]
+}
