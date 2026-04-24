@@ -111,10 +111,10 @@ The platform enables farmers to make **data-driven decisions**, improve producti
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/AgriAssistant-AI.git
+git clone https://github.com/your-username/AgriAssistant.git
 
 # Navigate to project
-cd AgriAssistant-AI
+cd AgriAssistant
 
 # Install dependencies
 npm install
